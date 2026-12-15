@@ -1,0 +1,32 @@
+# Never commit secrets, real data, uploads, logs, models or local environments (G1-6a)
+node_modules/
+dist/
+build/
+.vite/
+*.tsbuildinfo
+
+# Environment & secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+secrets/
+
+# Data, uploads, models, logs (should live in C:\chatbox-data, blocked here as defense-in-depth)
+data/
+imports/
+uploads/
+models/
+logs/
+*.log
+*.sqlite
+*.db
+*.onnx
+*.bin
+!scripts/**
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/settings.json

@@ -1,0 +1,29 @@
+{
+  "name": "admin-portal-assistant",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Stage 1: Local Admin Portal Assistant (Node.js + Fastify + React + PostgreSQL 18)",
+  "workspaces": [
+    "shared",
+    "backend",
+    "frontend"
+  ],
+  "scripts": {
+    "build:shared": "npm --workspace=shared run build",
+    "dev:backend": "npm --workspace=backend run dev",
+    "dev:frontend": "npm --workspace=frontend run dev",
+    "db:migrate": "npm --workspace=backend run db:migrate",
+    "bootstrap:admins": "npm --workspace=backend run bootstrap:admins",
+    "demo:generate": "npm --workspace=backend run demo:generate",
+    "data:import": "npm --workspace=backend run data:import",
+    "intent:benchmark": "npm --workspace=backend run intent:benchmark",
+    "intent:validate": "npm --workspace=backend run intent:validate",
+    "eval:stage1": "npm --workspace=backend run eval:stage1",
+    "test": "vitest run"
+  },
+  "devDependencies": {
+    "tsx": "^4.19.3",
+    "typescript": "^5.8.2",
+    "vitest": "^3.0.7"
+  }
+}
